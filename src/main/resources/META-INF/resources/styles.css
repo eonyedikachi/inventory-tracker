@@ -1,1 +1,20 @@
-/* Add your styles here */
+/* Inventory Tracker Styles */
+
+.dashboard-card {
+    transition: box-shadow 0.2s ease;
+}
+
+.dashboard-card:hover {
+    box-shadow: var(--lumo-box-shadow-s);
+}
+
+vaadin-grid {
+    --vaadin-grid-cell-padding: var(--lumo-space-s) var(--lumo-space-m);
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+    .dashboard-card {
+        min-width: 100% !important;
+    }
+}
