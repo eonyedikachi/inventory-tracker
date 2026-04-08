@@ -1,0 +1,34 @@
+[
+  {
+    "productName": "Wireless Bluetooth Headphones",
+    "sku": "WBH-1001",
+    "category": "Electronics",
+    "quantityInStock": 45,
+    "reorderLevel": 10,
+    "unitPrice": 59.99
+  },
+  {
+    "productName": "Ergonomic Office Chair",
+    "sku": "EOC-2002",
+    "category": "Furniture",
+    "quantityInStock": 3,
+    "reorderLevel": 5,
+    "unitPrice": 249.99
+  },
+  {
+    "productName": "Stainless Steel Water Bottle",
+    "sku": "SSW-3003",
+    "category": "Kitchen",
+    "quantityInStock": 0,
+    "reorderLevel": 15,
+    "unitPrice": 24.50
+  },
+  {
+    "productName": "USB-C Charging Cable 2m",
+    "sku": "UCC-4004",
+    "category": "Electronics",
+    "quantityInStock": 120,
+    "reorderLevel": 20,
+    "unitPrice": 12.99
+  }
+]
